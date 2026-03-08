@@ -1,0 +1,20 @@
+=== REST API STRUCTURE ===
+
+1. Single Object (Product):
+{
+    "id": "int",
+    "name": "string"
+}
+
+2. Array (Paginated Response):
+{
+    "items": "List[Product]",
+    "pagination": {
+        "total_items": "int",
+        "total_pages": "int",
+        "current_page": "int",
+        "page_size": "int",
+        "next_page": "url/null",
+        "prev_page": "url/null"
+    }
+}
